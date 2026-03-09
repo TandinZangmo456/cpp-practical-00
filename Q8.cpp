@@ -30,8 +30,8 @@ string revStr(string s) {
 }
 
 int main() {
-    string name = "Tenzin Wangchuk";
-    int sn = 20240101;
+    string name = "Tandin Zangmo";
+    int sn = 2230305;
 
     cout << "========================================\n Results for " << name << " (" << sn << ")\n========================================\n"
          << "digitSum: " << digitSum(sn) << "\n"

@@ -1,24 +1,35 @@
 #include <iostream>
 #include <string>
-
-using namespace std;
+#include <chrono>
+#include <ctime>
 
 int main() {
-    string name = "Tandin Zangmo";
-    int sn = 2230305, mark;
+    std::string name;
+    std::string studentNo;
+    int age;
 
-    cout << "Enter mark: ";
-    if (!(cin >> mark) || mark < 0 || mark > 100) {
-        return cout << "Invalid mark (0-100 only).", 0;
-    }
+    std::cout << "Enter your name : ";
+    std::getline(std::cin, name);
 
-    string g = (mark >= 75) ? "Distinction" : 
-               (mark >= 60) ? "Merit" : 
-               (mark >= 40) ? "Pass" : "Fail";
+    std::cout << "Enter student number : ";
+    std::getline(std::cin, studentNo);
 
-    cout << "Student : " << name << " (" << sn << ")\n";
-    cout << "Mark    : " << mark << "\nGrade   : " << g << "\n";
-    cout << "Result  : " << (g != "Fail" ? "Passed" : "Failed") << "\n";
+    std::cout << "Enter your age : ";
+    if (!(std::cin >> age)) return 0;
+
+    auto now = std::chrono::system_clock::now();
+    std::time_t t = std::chrono::system_clock::to_time_t(now);
+    std::tm* lt = std::localtime(&t);
+    int currentYear = lt->tm_year + 1900;
+
+    int yearOfBirth = currentYear - age;
+    int yearAt100 = yearOfBirth + 100;
+
+    std::cout << "Summary\n";
+    std::cout << "Name : " << name << "\n";
+    std::cout << "Student No : " << studentNo << "\n";
+    std::cout << "Year of Birth : " << yearOfBirth << "\n";
+    std::cout << "Year at Age 100: " << yearAt100 << "\n";
 
     return 0;
 }

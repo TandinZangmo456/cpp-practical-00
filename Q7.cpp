@@ -5,8 +5,8 @@
 using namespace std;
 
 int main() {
-    string name = "Tenzin Wangchuk";
-    int sn = 20240101, marks[] = {85, 72, 90, 65, 78}, n = 5;
+    string name = "Tandin Zangmo";
+    int sn = 2230305, marks[] = {85, 72, 90, 65, 78}, n = 5;
     int hi = marks[0], lo = marks[0], above = 0;
     double sum = 0;
 

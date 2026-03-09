@@ -9,42 +9,35 @@ using namespace std;
 
 class Student {
 private:
-    // Encapsulated data - not accessible outside the class
     string name;
     int studentNumber;
     vector<float> marks;
 
 public:
-    // Parameterized Constructor
     Student(string n, int num) : name(n), studentNumber(num) {}
 
-    // Method to add a mark
     void addMark(float m) {
         if (m >= 0 && m <= 100) {
             marks.push_back(m);
         }
     }
 
-    // Calculate Average
     float getAverage() {
         if (marks.empty()) return 0;
         float sum = accumulate(marks.begin(), marks.end(), 0.0f);
         return sum / marks.size();
     }
 
-    // Find Highest Mark
     float getHighest() {
         if (marks.empty()) return 0;
         return *max_element(marks.begin(), marks.end());
     }
 
-    // Find Lowest Mark
     float getLowest() {
         if (marks.empty()) return 0;
         return *min_element(marks.begin(), marks.end());
     }
 
-    // Main reporting method
     void printReport() {
         float avg = getAverage();
         string classification;
@@ -74,17 +67,14 @@ public:
 };
 
 int main() {
-    // Instantiate the class (Create an object)
-    Student myProfile("Tenzin Wangchuk", 20240101);
+    Student myProfile("Tandin Zangmo", 2230305);
 
-    // Add 5 marks
     myProfile.addMark(88);
     myProfile.addMark(76);
     myProfile.addMark(91);
     myProfile.addMark(65);
     myProfile.addMark(83);
 
-    // Generate the report
     myProfile.printReport();
 
     return 0;
