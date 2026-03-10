@@ -17,13 +17,13 @@
 ![alt text](screenshots/Q2.png)
 
 ### Q3: String Manipulation
-**Concepts:** `toupper`, `tolower`, String indexing, Search algorithms.
+**Concepts:** String indexing, Search algorithms.
 * **Description:** Processes a full name string to generate uppercase and lowercase versions, calculates length, and extracts initials using a boolean toggle logic.
 
 ![alt text](screenshots/Q3.png)
 
 ### Q4: Chrono & Time Calculation
-**Concepts:** `<chrono>`, `<ctime>`, User input handling.
+**Concepts:** User input handling.
 * **Description:** Captures user age and calculates the Year of Birth and the year the user will turn 100 by interfacing with the system's real-time clock.
 
 ![alt text](screenshots/Q4.png)
@@ -35,7 +35,7 @@
 ![alt text](screenshots/Q5.png)
 
 ### Q6: Loop-Based Pattern Generation
-**Concepts:** `for` loops, String constructors, Multi-line output.
+**Concepts:** for loops, String constructors, Multi-line output.
 * **Description:** Generates three patterns: name repetition, a dynamic right-angled triangle of asterisks, and a multiplication table based on the student number's last digit.
 
 ![alt text](screenshots/Q6.png)
@@ -53,14 +53,14 @@
 ![alt text](screenshots/Q8.png)
 
 ### Q9: Vector & Dynamic Collections
-**Concepts:** `std::vector`, STL Algorithms (`sort`, `accumulate`), Erase-Remove idiom.
+**Concepts:** STL Algorithms (`sort`, `accumulate`), Erase-Remove idiom.
 * **Description:** Manages a dynamic list of integers. It sorts the data and automatically filters out any values that fall below the calculated average.
 
 ![alt text](screenshots/Q9.png)
 
 ### Q10: Classes & Object-Oriented Design
 **Concepts:** Encapsulation, Private attributes, Public methods, Constructors.
-* **Description:** The final project uses a `Student` class to encapsulate name and marks. It provides a clean interface to add data and generate a comprehensive academic report.
+* **Description:** The final project uses a Student class to encapsulate name and marks. It provides a clean interface to add data and generate a comprehensive academic report.
 
 ![alt text](screenshots/Q10.png)
 
